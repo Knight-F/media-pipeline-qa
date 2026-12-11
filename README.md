@@ -4,7 +4,7 @@ A Python/FFmpeg tool for answering three questions about a render: Did it meet t
 
 ## Run it
 
-Requires Python 3.11+ and `ffmpeg`/`ffprobe` on PATH. The demo and tests use FFV1, libx264 and FFmpeg's `ebur128` and `signalstats` filters. Local verification used FFmpeg 8.1.2; the included Linux workflow is not yet run on GitHub.
+Requires Python 3.11+ and `ffmpeg`/`ffprobe` on PATH. The demo and tests use FFV1, libx264 and FFmpeg's `ebur128` and `signalstats` filters. Local verification used FFmpeg 8.1.2. The [GitHub Actions workflow](https://github.com/Knight-F/media-pipeline-qa/actions/workflows/tests.yml) also runs the tests and demo on Linux.
 
 ```sh
 python3 -m venv .venv
