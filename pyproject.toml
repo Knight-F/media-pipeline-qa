@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "media-pipeline-qa"
+version = "0.1.0"
+description = "Frame-exact conform and technical QA for rendered media"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26,<3"]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<10"]
+
+[project.scripts]
+mpqa = "mpqa.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["mpqa*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
